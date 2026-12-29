@@ -56,60 +56,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-body.project-bg {
-  background: transparent;
-}
-
-body.project-bg::before {
-  content: "";
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: linear-gradient(var(--page-wash), var(--page-wash)), var(--page-bg);
-  background-size: cover;
-  background-position: center;
-  z-index: -1;
-  pointer-events: none;
-}
-
-body.project-isoas {
-  --page-bg: url("assets/images/isoasbg.jpg");
-  --page-wash: rgba(255, 255, 255, 0.62);
-}
-
-body.project-hsh {
-  --page-bg: url("assets/images/hshbg.jpg");
-  --page-wash: rgba(255, 255, 255, 0.54);
-}
-
-body.project-pibby {
-  --page-bg: url("assets/images/pibbybg.jpg");
-  --page-wash: rgba(255, 255, 255, 0.62);
-}
-
-body.project-koi {
-  background-image: none;
-  background-color: #f3eff9;
-}
-
-body.project-koi::before {
-  content: "";
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url("assets/images/koi-poster.jpg");
-  background-size: cover;
-  background-position: center;
-  opacity: 0.12;
-  filter: blur(4px);
-  z-index: 0;
-  pointer-events: none;
-}
-
 #snow-canvas {
   position: fixed;
   top: 0;
@@ -252,6 +198,7 @@ p:last-child {
 }
 
 .page-lead {
+  color: var(--plum);
   font-size: 21px;
   max-width: 62ch;
   margin: 0;
@@ -511,6 +458,7 @@ p:last-child {
 }
 
 .hero-text {
+  color: var(--plum);
   font-size: 19px;
   max-width: 52ch;
   margin: 0 0 24px;
@@ -733,12 +681,6 @@ a.partner-logo:hover img {
   }
 }
 
-body.project-bg header.site-header,
-body.project-bg main {
-  position: relative;
-  z-index: 1;
-}
-
 .back-link {
   display: inline-block;
   padding: 0 0 14px;
@@ -811,6 +753,20 @@ body.project-bg main {
   }
 }
 
+@media (max-width: 1380px) {
+  .hero-art-stack {
+    transform: translateX(6.5%) scale(0.92);
+  }
+}
+
+@media (max-width: 900px) and (min-width: 761px) {
+  .hero-art-stack {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 @media (max-width: 760px) {
   .site-header {
     padding: 10px 20px;
@@ -862,6 +818,10 @@ body.project-bg main {
 
   .hero h1 {
     font-size: 38px;
+  }
+
+  .hero-art-stack {
+    transform: translateX(6.5%) scale(0.92);
   }
 
   .project-hero .card h1 {
