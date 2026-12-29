@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacts | Star Studios Production Co.</title>
+  <meta name="description" content="Contact Star Studios Production Co. for questions, partnerships, and social updates.">
+  <meta name="theme-color" content="#32205c">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js?v=13" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="../" class="brand" aria-label="Star Studios home">
+      <img src="../assets/images/logo.png" alt="Star Studios">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../about/">About us</a>
+      <a href="../contacts/" class="active" aria-current="page">Contacts</a>
+      <a href="../commissions/">Commissions</a>
+      <a href="../projects/">Our projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section" aria-labelledby="contacts-title">
+      <h1 id="contacts-title">Contacts</h1>
+      <form class="contact-form" id="contact-form" action="mailto:contact@starstudiosproductionco.com" method="post" enctype="text/plain">
+        <div class="form-row">
+          <div class="field">
+            <label for="first-name">First name *</label>
+            <input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="last-name">Last name *</label>
+            <input id="last-name" name="last-name" type="text" autocomplete="family-name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="subject">Subject *</label>
+            <input id="subject" name="subject" type="text" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Leave us a message... *</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <input class="form-honeypot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="section-action"><button class="btn" type="submit">Submit</button></p>
+        <p class="form-note" id="form-status" role="status" aria-live="polite">Fill in the form and we will send your message to our inbox. You can also email us directly at <a href="mailto:contact@starstudiosproductionco.com">contact@starstudiosproductionco.com</a>.</p>
+      </form>
+    </section>
+
+    <section class="section" aria-labelledby="direct-title">
+      <h2 id="direct-title">Direct email</h2>
+      <div class="contact-grid">
+        <div class="card contact-card">
+          <h2>Got a question?</h2>
+          <p>Contact us here.</p>
+          <a href="mailto:contact@starstudiosproductionco.com">contact@starstudiosproductionco.com</a>
+        </div>
+        <div class="card contact-card">
+          <h2>Want to partner with us?</h2>
+          <p>This is not the correct email to pitch shows or other ideas; it is for partnerships with other teams and individuals.</p>
+          <a href="mailto:partnerships@starstudiosproductionco.com">partnerships@starstudiosproductionco.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="find-title">
+      <h2 id="find-title">Find us</h2>
+      <div class="button-row">
+        <a href="https://www.youtube.com/@StarStudiosProductionCo" class="btn" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://x.com/StarStudio_Prod" class="btn" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://discord.gg/PH5ZA6pkWG" class="btn" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://www.tiktok.com/@star.studios.prod" class="btn" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://www.instagram.com/starstudiosproductionco/" class="btn" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
